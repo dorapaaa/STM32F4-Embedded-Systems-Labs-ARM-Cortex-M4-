@@ -10,7 +10,7 @@ Across the three laboratories, the firmware progresses from low-level **C / Asse
 
 ---
 
-## Lab 1: Smart Access Control System (`Lab1/`)
+## Lab 1: Smart Access Control System (`lab1/`)
 
 Implements a PIN authentication and cryptographic unlock pipeline combining **C** test orchestration with **ARM Thumb-2 Assembly** routines adhering to the **ARM Architecture Procedure Call Standard (AAPCS)** (`R0` argument/return passing and shared global data variables):
 
@@ -23,7 +23,7 @@ Implements a PIN authentication and cryptographic unlock pipeline combining **C*
 
 ---
 
-## Lab 2: Interrupt-Driven Profile Control System (`Lab2/`)
+## Lab 2: Interrupt-Driven Profile Control System (`lab2/`)
 
 Implements a deterministic, non-blocking LED frequency-profile controller driven by **UART serial commands** and a hardware **Emergency Stop (E-STOP)** button:
 
@@ -35,7 +35,7 @@ Implements a deterministic, non-blocking LED frequency-profile controller driven
 
 ---
 
-## Lab 3: BMP280 Environmental Telemetry & Alarm System (`Lab3/`)
+## Lab 3: BMP280 Environmental Telemetry & Alarm System (`lab3/`)
 
 Implements an **I2C-based environmental telemetry and safety-monitoring node** interfacing with a **Bosch BMP280** barometric pressure and temperature sensor:
 
