@@ -51,4 +51,15 @@ All three laboratories were verified on physical **NUCLEO-F411RE** hardware usin
 
 | Lab | Core Peripherals & Interfaces | Verification & Stress Scenarios | Status |
 | :--- | :--- | :--- | :---: |
-| **Lab 1** | ARM Core Registers, Stack, ITM SWO Trace | 5 PIN vectors (`"A9b3"`, `"1234"`, `"aZ0!"`, `"Hello42"`, `"M4"`), step-by-
+| **Lab 1** | ARM Core Registers, Stack, ITM SWO Trace | 5 PIN vectors (`"A9b3"`, `"1234"`, `"aZ0!"`, `"Hello42"`, `"M4"`), step-by-step register & memory inspection | **Verified** |
+| **Lab 2** | UART2, SysTick (`1 ms`), EXTI (`PC13`), GPIO LEDs | Valid/looping profiles, invalid input rejection, `4 s` / `5 s` timeouts, E-STOP halt & `"UNLOCK"` recovery | **Verified** |
+| **Lab 3** | I2C1 (`PB8`/`PB9`), UART2, SysTick, EXTI (`PC13`, `PA4`), `PA8` LED | BMP280 register read & IIR filtering (`f`), $P_0$ calibration, 3-rule alarm triggers ($T > 35^\circ\text{C}$, $\Delta P > 10\text{ hPa}$, rapid drop $> 5\text{ hPa}$), state recovery (`c`) | **Verified** |
+
+---
+
+## Tools & Documentation
+
+* **Target Hardware:** STMicroelectronics **NUCLEO-F411RE** (`STM32F411RET6`, ARM Cortex-M4), Bosch **BMP280** Sensor
+* **Languages & Toolchain:** Embedded C, ARM Thumb-2 Assembly, **Keil MDK-ARM uVision5**, **Tera Term**
+* **Technical Reports:** Full laboratory reports (in Greek, covering architecture design, debugging challenges, and test logs) are included inside `Lab1/`, `Lab2/`, and `Lab3/`.
+* **Authors:** Developed collaboratively by a 2-member student team (**Team 12**) for the *Microprocessors and Peripherals* laboratory course.
